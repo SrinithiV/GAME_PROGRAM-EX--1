@@ -23,4 +23,4 @@ To implement and demonstrate various material effects in Unreal Engine, includin
 <img width="1192" height="791" alt="image" src="https://github.com/user-attachments/assets/0d79833a-6a8a-4a2f-af48-2b3f335659ce" />
 
 ## Result:
-Successfully implemented a material in Unreal Engine showcasing emissive glow using emissive color and intensity. Variable surface roughness to simulate different textures. Metallic appearance adjustment to reflect light like real-world metals. This setup enables dynamic, realistic materials suitable for use in environments, characters, and VFX in Unreal Engine projects.
+Successfully implemented a material in Unreal Engine showcasing emissive glow using emissive color and intensity, variable surface roughness to simulate different textures and metallic appearance adjustment to reflect light like real-world metals. This setup enables dynamic, realistic materials suitable for use in environments, characters, and VFX in Unreal Engine projects.
