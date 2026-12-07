@@ -1,7 +1,7 @@
 ## EX No : 1 
 ## Implementing various effects in a material such as emissive, roughness and metallic properties in Unreal Engine
 ### Name : SRINITHI V
-### Reg NO : 212223115003
+### Reg No : 212223115003
 ## Aim:
 To implement and demonstrate various material effects in Unreal Engine, including emissive, roughness, and metallic properties, using the Material Editor.
 
